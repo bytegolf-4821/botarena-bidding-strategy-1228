@@ -9,6 +9,7 @@ Deterministic BotArena bidding strategy: cherry-pick orders by surplus per capac
 ## Run it
 
 ```sh
+node main.ts   # reads /input/<id>.in, writes /output/<id>.out
 python3 test_strategy.py
 ```
 
